@@ -20,10 +20,20 @@ Los archivos fuente se encuentran en `practica03/src/icc/`:
 
 ---
 
-##  Compilación y Ejecución
+## Compilación y Ejecución
 
-### Si los archivos incluyen `package icc;`
-Ubícate en la carpeta `src/` y compila ambas clases:
+Ubícate en el directorio donde se encuentran `Mensaje.java` y `Contestadora.java` 
+
+### 1. Compilación
+Compila ambas clases juntas para que Java enlace `Contestadora` con `Mensaje`:
 
 ```bash
-javac icc/Mensaje.java icc/Contestadora.java
+javac Mensaje.java Contestadora.java
+
+### 2. Ejecución
+Ejecuta únicamente Contestadora, ya que es la clase que contiene el método main
+
+```bash
+java Contestadora
+
+## AUTOR. Velasco González Javier Emanuel
